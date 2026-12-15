@@ -149,7 +149,6 @@ window.AdminApp = {
     if(typeof window.AdminQuimicosActualizar === "function"){
       window.AdminQuimicosActualizar();
     }
-    window.MonitoreoFT?.render();
     if(window.AdminUpv) AdminUpv.render();
   }
 };

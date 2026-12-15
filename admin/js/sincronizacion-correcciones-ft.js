@@ -54,9 +54,6 @@
       ultimaActualizacion=new Date().toISOString();
       ultimoError=null;
 
-      if(global.MonitoreoFT?.render){
-        global.MonitoreoFT.render();
-      }
 
 
       return {
