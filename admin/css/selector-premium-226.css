@@ -30,8 +30,8 @@
 #platformSelector204 .premium-escenario-231 {
   position: relative !important;
 
-  width: min(100vw, 177.6833vh) !important;
-  aspect-ratio: 1672 / 941 !important;
+  width: min(100vw, 175vh) !important;
+  aspect-ratio: 1659 / 948 !important;
 
   margin: 0 !important;
   padding: 0 !important;
@@ -41,12 +41,13 @@
   pointer-events: auto !important;
 
   background:
-    url("../assets/cuichapa-selector-premium.png")
+    url("../assets/cuichapa-selector-premium.png?v=347B")
     center / 100% 100% no-repeat !important;
 }
 
 #platformSelector204 #platformOperations204,
-#platformSelector204 #platformWorks204 {
+#platformSelector204 #platformWorks204,
+#platformSelector204 #platformLevels347 {
   position: absolute !important;
 
   top: 40.5% !important;
@@ -86,13 +87,15 @@
 }
 
 #platformSelector204 #platformOperations204 *,
-#platformSelector204 #platformWorks204 * {
+#platformSelector204 #platformWorks204 *,
+#platformSelector204 #platformLevels347 * {
   opacity: 0 !important;
   pointer-events: none !important;
 }
 
 #platformSelector204 #platformOperations204:hover,
-#platformSelector204 #platformWorks204:hover {
+#platformSelector204 #platformWorks204:hover,
+#platformSelector204 #platformLevels347:hover {
   background: rgba(65,170,255,.12) !important;
 
   box-shadow:
@@ -101,12 +104,38 @@
 }
 
 #platformSelector204 #platformOperations204:active,
-#platformSelector204 #platformWorks204:active {
+#platformSelector204 #platformWorks204:active,
+#platformSelector204 #platformLevels347:active {
   background: rgba(65,170,255,.25) !important;
 }
 
 #platformSelector204 #platformOperations204:focus-visible,
-#platformSelector204 #platformWorks204:focus-visible {
+#platformSelector204 #platformWorks204:focus-visible,
+#platformSelector204 #platformLevels347:focus-visible {
   outline: 3px solid #69dfff !important;
   outline-offset: -4px !important;
+}
+
+
+/* SELECTOR_TRES_ACCESOS_347B */
+
+#platformSelector204 #platformOperations204,
+#platformSelector204 #platformWorks204,
+#platformSelector204 #platformLevels347 {
+  top: 40.4% !important;
+  height: 43.4% !important;
+  width: 24.5% !important;
+  border-radius: 2.7vw !important;
+}
+
+#platformSelector204 #platformOperations204 {
+  left: 12.2% !important;
+}
+
+#platformSelector204 #platformWorks204 {
+  left: 38.1% !important;
+}
+
+#platformSelector204 #platformLevels347 {
+  left: 63.9% !important;
 }
